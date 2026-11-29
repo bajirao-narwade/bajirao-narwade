@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="48" viewBox="0 0 760 48" role="img" aria-label="Core Engineering Focus Areas Header">
+  <rect width="760" height="48" rx="8" fill="#0f172a"/>
+  <rect x="0" y="0" width="6" height="48" rx="3" fill="#ec4899"/>
+  <text x="22" y="31" fill="#f8fafc" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" font-style="italic">
+    Core Engineering Focus Areas
+  </text>
+  <text x="360" y="29" fill="#94a3b8" font-family="'Consolas', monospace" font-size="13">
+    // AI Automation · Full-Stack Web · Core CS
+  </text>
+</svg>
