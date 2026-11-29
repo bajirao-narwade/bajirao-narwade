@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Bajirao Nilkanth Narwade - GitHub Profile Hero Banner">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#1a1438"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bnAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="bnDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="230" rx="16" fill="url(#bnBg)"/>
+  <rect width="900" height="230" rx="16" fill="url(#bnDots)" opacity="0.5"/>
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#bnAccent)"/>
+
+  <!-- BN Emblem -->
+  <g transform="translate(46, 54)">
+    <rect x="0" y="0" width="68" height="68" rx="16" fill="#0f172a" stroke="url(#bnAccent)" stroke-width="2.5"/>
+    <path d="M16 48 V20 H27 C33 20 35 25 32 30 C36 33 36 48 27 48 H16 Z" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M40 48 V20 L54 48 V20" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Display Sans Font Title -->
+  <text x="136" y="84" fill="#f8fafc" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0.4">
+    Bajirao Nilkanth Narwade
+  </text>
+
+  <!-- Editorial Serif Font Subtitle -->
+  <text x="136" y="116" fill="#e2e8f0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18">
+    3rd Year BCA @ MIT ACSC, Alandi, Pune — AI, Automation &amp; MERN Developer
+  </text>
+
+  <!-- Monospace Font Terminal Pill -->
+  <g transform="translate(136, 142)">
+    <rect x="0" y="0" width="710" height="44" rx="8" fill="#090d16" stroke="#334155" stroke-width="1"/>
+    <circle cx="18" cy="22" r="5" fill="#f87171"/>
+    <circle cx="34" cy="22" r="5" fill="#fbbf24"/>
+    <circle cx="50" cy="22" r="5" fill="#34d399"/>
+    <text x="72" y="27" fill="#f59e0b" font-family="'Consolas', 'Courier New', monospace" font-size="14" font-weight="600">
+      &gt; bajirao.deploy --skills "Python | JS | MERN | SQL | AI-Automation | Hardware"
+    </text>
+  </g>
+</svg>
